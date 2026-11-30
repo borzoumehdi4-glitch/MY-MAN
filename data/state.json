@@ -925,6 +925,14 @@
       "url": "https://think.ing.com/opinions/think-ahead-the-ecbs-new-boss-has-timing-on-his-side/",
       "summary": "[auto] Mechanical summary (not analysed): There's never an easy time to be a central banker. But whisper it, new ECB President Pablo Hernández de Cos may just have picked the perfect moment to take charge, writes James Smith [article, macro]",
       "story_ids": []
+    },
+    {
+      "id": "the-commodities-feed-opec-pushes-back-production",
+      "date": "2026-11-30",
+      "title": "The Commodities Feed: OPEC+ delays production quota decision",
+      "url": "https://think.ing.com/articles/the-commodities-feed-opec-pushes-back-production-quota-decision301126/",
+      "summary": "[auto] Mechanical summary (not analysed): Energy: No decision from OPEC+ While oil prices posted their first weekly gain since late October, the market remains on track for its first monthly decline since June. The market has seen significant risk-premium erosion in November as the US has refrained from renewing strikes on Iran following the midterm elections. [article, commodities]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2046,6 +2054,10 @@
     {
       "date": "2026-11-27",
       "text": "Auto-ingest (GitHub Actions): 5 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Auto-ingest (GitHub Actions): 1 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
 }
