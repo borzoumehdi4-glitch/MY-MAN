@@ -933,6 +933,46 @@
       "url": "https://think.ing.com/articles/the-commodities-feed-opec-pushes-back-production-quota-decision301126/",
       "summary": "[auto] Mechanical summary (not analysed): Energy: No decision from OPEC+ While oil prices posted their first weekly gain since late October, the market remains on track for its first monthly decline since June. The market has seen significant risk-premium erosion in November as the US has refrained from renewing strikes on Iran following the midterm elections. [article, commodities]",
       "story_ids": []
+    },
+    {
+      "id": "rates-spark-can-core-cpi-stabilise",
+      "date": "2026-11-30",
+      "title": "Rates Spark: Can core CPI stabilise?",
+      "url": "https://think.ing.com/articles/rates-spark-can-core-cpi-stabilise/",
+      "summary": "[auto] Mechanical summary (not analysed): Eurozone core inflation is expected to come in at 2.6% but an upside surprise will not be appreciated by euro rates [article, rates]",
+      "story_ids": []
+    },
+    {
+      "id": "fx-daily-its-still-all-about-rates",
+      "date": "2026-12-01",
+      "title": "FX Daily: It’s still all about rates",
+      "url": "https://think.ing.com/articles/fx-daily-its-still-all-about-rates/",
+      "summary": "[auto] Mechanical summary (not analysed): USD: Look no further than Fed pricing Recovering risk sentiment has gone hand in hand with a stronger dollar at the start of this week, reinforcing the message that FX markets remain laser-focused on central banks as the main directional catalyst. [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "rates-spark-benign-inflation-not-stopping-bearis",
+      "date": "2026-12-01",
+      "title": "Rates Spark: US 10yr back above 5%, and more to come",
+      "url": "https://think.ing.com/articles/rates-spark-benign-inflation-not-stopping-bearish-mood/",
+      "summary": "[auto] Mechanical summary (not analysed): The US 10yr pops back above 5% while repo conditions maintain tightness A few items of note from Tuesday. First, the US data was firm. Job openings were up and layoffs down. Manufacturing orders sentiment was up, as were employment intentions. And price pressures remained elevated (the PMI measure is still in the 70s). [article, macro/rates]",
+      "story_ids": []
+    },
+    {
+      "id": "eurozone-inflation-dropped-in-november-with-core",
+      "date": "2026-12-01",
+      "title": "Eurozone inflation dropped in November with core inflation slipping back",
+      "url": "https://think.ing.com/snaps/eurozone-inflation-dropped-in-november-with-core-inflation-slipping-back/",
+      "summary": "[auto] Mechanical summary (not analysed): The decline from 4% to 3.7% was driven both by energy prices and core inflation. While the ECB remains vigilant, broader inflationary pressures remain modest in the current moderate growth environment [article, macro]",
+      "story_ids": []
+    },
+    {
+      "id": "the-commodities-feed-oil-market-rallies-followin",
+      "date": "2026-12-02",
+      "title": "The Commodities Feed: Oil market rallies amid Persian Gulf attacks",
+      "url": "https://think.ing.com/articles/the-commodities-feed-oil-market-rallies-following-persian-gulf-attacks021226/",
+      "summary": "[auto] Mechanical summary (not analysed): Energy – The trend remains downward for oil prices Oil prices saw renewed strength yesterday with ICE Brent settling 4.8% higher, following reports of additional attacks in the Persian Gulf, including Iranian claims of several tankers hitting sea mines in the Strait of Hormuz. [article, commodities]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2058,6 +2098,10 @@
     {
       "date": "2026-11-30",
       "text": "Auto-ingest (GitHub Actions): 1 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Auto-ingest (GitHub Actions): 5 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
 }
