@@ -973,6 +973,46 @@
       "url": "https://think.ing.com/articles/the-commodities-feed-oil-market-rallies-following-persian-gulf-attacks021226/",
       "summary": "[auto] Mechanical summary (not analysed): Energy – The trend remains downward for oil prices Oil prices saw renewed strength yesterday with ICE Brent settling 4.8% higher, following reports of additional attacks in the Persian Gulf, including Iranian claims of several tankers hitting sea mines in the Strait of Hormuz. [article, commodities]",
       "story_ids": []
+    },
+    {
+      "id": "frances-presidential-race-gets-a-new-pro-market",
+      "date": "2026-12-02",
+      "title": "France’s presidential race gets a new pro-market contender",
+      "url": "https://think.ing.com/articles/frances-presidential-race-gets-a-new-pro-market-contender/",
+      "summary": "[auto] Mechanical summary (not analysed): EUROPE: David Lisnard has emerged as a rising contender in France’s 2027 presidential campaign. His economically liberal agenda may appeal to financial markets, but his support remains volatile, and his programme is still neither detailed nor costed [article, macro]",
+      "story_ids": []
+    },
+    {
+      "id": "fx-daily-yen-is-back-in-intervention-territory",
+      "date": "2026-12-02",
+      "title": "FX Daily: Yen is back in intervention territory",
+      "url": "https://think.ing.com/articles/fx-daily-yen-is-back-in-intervention-territory/",
+      "summary": "[auto] Mechanical summary (not analysed): With front-end USD rates still supported, low yielders are fighting an uphill battle. EUR/USD may be heading to a test of 1.080 after soft eurozone inflation, and USD/JPY is back in intervention territory after moving past 160.0. The BoJ may be a bit more patient though, given the macro nature of the move, and a yen recovery may need to wait longer [article, macro]",
+      "story_ids": []
+    },
+    {
+      "id": "eurozone-unemployment-is-on-the-rise",
+      "date": "2026-12-02",
+      "title": "Eurozone unemployment is on the rise",
+      "url": "https://think.ing.com/snaps/eurozone-unemployment-is-on-the-rise/",
+      "summary": "[auto] Mechanical summary (not analysed): The unemployment rate increased to 6.6% in October, which is up from 6.3% at the start of the year. While the rate is historically still very low, this is further evidence of a cooling labour market which makes this inflation shock very different from that of 2022 from a labour market perspective [article, macro]",
+      "story_ids": []
+    },
+    {
+      "id": "fx-daily-french-pain-eases-euro-pain-doesnt",
+      "date": "2026-12-03",
+      "title": "FX Daily: French pain eases, euro pain doesn’t",
+      "url": "https://think.ing.com/articles/fx-daily-french-pain-eases-euro-pain-doesnt/",
+      "summary": "[auto] Mechanical summary (not analysed): USD: US data to stay supportive US data today and tomorrow will test the dollar’s recent strength and could encourage another build-up in speculative longs if front-end rates move higher again. Our short-term view on the dollar is unchanged: we think we are not far from the peak, but supportive short-term rate dynamics leave room for some additional gains. [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "rates-spark-real-rates-lift-global-yields-as-fre",
+      "date": "2026-12-03",
+      "title": "Rates Spark: Real rates lift global yields as French spreads tighten",
+      "url": "https://think.ing.com/articles/rates-spark-real-rates-lift-global-yields-as-french-spreads-tighten/",
+      "summary": "[auto] Mechanical summary (not analysed): Rising real rates, not inflation expectations, are pushing global bond yields higher. France’s 10-year spread over Germany has fallen below 130bp and could narrow further, but political uncertainty may still cut the rally short [article, macro]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2101,6 +2141,10 @@
     },
     {
       "date": "2026-12-02",
+      "text": "Auto-ingest (GitHub Actions): 5 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-03",
       "text": "Auto-ingest (GitHub Actions): 5 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
