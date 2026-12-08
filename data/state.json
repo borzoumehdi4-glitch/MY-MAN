@@ -1069,6 +1069,22 @@
       "url": "https://think.ing.com/articles/rbnz-preview-25bp-hike-with-a-cautious-guidance/",
       "summary": "[auto] Mechanical summary (not analysed): Well-telegraphed hike We expect the Reserve Bank of New Zealand to raise the policy rate by 25bp to 3.0% on 9 December (1am GMT). Markets are pricing in 23bp and consensus is unanimously calling for a hike, meaning the market impact should be driven entirely by the vote split, guidance and new projections. On the vote split, we expect a unanimous decision. [article, fx]",
       "story_ids": []
+    },
+    {
+      "id": "rates-spark-france-shines-as-broader-sentiment-r",
+      "date": "2026-12-07",
+      "title": "Rates Spark: France shines as broader sentiment remains jittery",
+      "url": "https://think.ing.com/articles/rates-spark-france-shines-as-broader-sentiment-remains-jittery/",
+      "summary": "[auto] Mechanical summary (not analysed): OAT–Bund spread narrows as Lisnard gains in the polls Sentiment around the AI narrative remains jittery and has allowed rates to stay lower in the wake of the surprisingly weak US jobs report. In Europe, French bonds have remained largely unaffected by broader market sentiment. The 10y OAT/Bund spread has narrowed to 125bp, its tightest level since the end of September. [article, macro/rates]",
+      "story_ids": []
+    },
+    {
+      "id": "bank-of-canada-to-hike-again-despite-muted-infla",
+      "date": "2026-12-08",
+      "title": "Bank of Canada to hike again despite muted inflation",
+      "url": "https://think.ing.com/articles/bank-of-canada-to-hike-again-despite-muted-inflation/",
+      "summary": "[auto] Mechanical summary (not analysed): Growth allows another hike BoC officials have sounded more hawkish of late and there is a growing belief that they will raise rates at back-to-back meetings after having hiked in late October. Third-quarter GDP growth was stronger than expected, inflation is at the top end of the target range and policy rates, at 2.5%, are well below levels in most other major economies. [article, fx]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2210,6 +2226,10 @@
     {
       "date": "2026-12-07",
       "text": "Auto-ingest (GitHub Actions): 3 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Auto-ingest (GitHub Actions): 2 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
 }
