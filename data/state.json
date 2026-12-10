@@ -1181,6 +1181,54 @@
       "url": "https://think.ing.com/articles/the-comeback-of-japanese-foreign-bond-buyers/",
       "summary": "[auto] Mechanical summary (not analysed): We think Japanese investors could return as an important buyer of global bonds in 2027 [article, rates]",
       "story_ids": []
+    },
+    {
+      "id": "rates-spark-treasuries-like-what-they-see-so-far",
+      "date": "2026-12-09",
+      "title": "Rates Spark: Treasuries like what they see, so far",
+      "url": "https://think.ing.com/articles/rates-spark-treasuries-like-what-they-see-so-far/",
+      "summary": "[auto] Mechanical summary (not analysed): Treasuries see a hawkish Fed in play, and choose to take comfort from this [article, rates]",
+      "story_ids": []
+    },
+    {
+      "id": "fx-too-early-to-bet-against-the-dollar",
+      "date": "2026-12-10",
+      "title": "FX: Too early to bet against the dollar",
+      "url": "https://think.ing.com/articles/fx-too-early-to-bet-against-the-dollar/",
+      "summary": "[auto] Mechanical summary (not analysed): We expect dollar strength to last a couple more months [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "hold-for-monthly-oil-falls-as-market-focuses-on",
+      "date": "2026-12-10",
+      "title": "Oil falls as market focuses on surplus expectations",
+      "url": "https://think.ing.com/articles/hold-for-monthly-oil-falls-as-market-focuses-on-surplus-expectations/",
+      "summary": "[auto] Mechanical summary (not analysed): Our base case for 2027 is that flows continue to recover, returning the oil market to a large surplus [article, commodities]",
+      "story_ids": []
+    },
+    {
+      "id": "hold-for-monthly-rates-inflation-is-what-really",
+      "date": "2026-12-10",
+      "title": "Rates: Inflation is what really matters",
+      "url": "https://think.ing.com/articles/hold-for-monthly-rates-inflation-is-what-really-matters/",
+      "summary": "[auto] Mechanical summary (not analysed): We see upside pressure on market rates through the first quarter. After that, we're more relaxed [article, rates]",
+      "story_ids": []
+    },
+    {
+      "id": "norway-core-inflation-bump-to-delay-norges-bank",
+      "date": "2026-12-10",
+      "title": "Norges Bank preview: Core inflation bump to delay dovish turn",
+      "url": "https://think.ing.com/articles/norway-core-inflation-bump-to-delay-norges-bank-dovish-turn/",
+      "summary": "[auto] Mechanical summary (not analysed): Core inflation bounces, but rate hike unlikely Norway delivered mixed inflation figures this morning. Headline inflation slowed from 3.6% to 3.3% in November, matching consensus and slightly undershooting Norges Bank’s 3.4% estimate. Core inflation (CPI-ATE), however, accelerated from 2.7% to 3.0%, above both consensus (2.9%) and the central bank’s projection (2.8%). [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "rates-spark-are-we-set-for-a-big-bond-rally",
+      "date": "2026-12-10",
+      "title": "Rates Spark: Are we set for a big bond rally?",
+      "url": "https://think.ing.com/articles/rates-spark-are-we-set-for-a-big-bond-rally/",
+      "summary": "[auto] Mechanical summary (not analysed): The post CPI reaction is far more nuanced than first impressions suggest We got the CPI number that we expected: a drop in headline inflation and a tolerable core reading on the month. The thing is, we're still looking at headline inflation running at 3.7% and core inflation running at 2.9%. As stand-alone numbers, these are not good. [article, macro/rates]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2330,6 +2378,10 @@
     {
       "date": "2026-12-09",
       "text": "Auto-ingest (GitHub Actions): 12 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Auto-ingest (GitHub Actions): 6 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
 }
