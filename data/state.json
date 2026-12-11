@@ -1229,6 +1229,22 @@
       "url": "https://think.ing.com/articles/rates-spark-are-we-set-for-a-big-bond-rally/",
       "summary": "[auto] Mechanical summary (not analysed): The post CPI reaction is far more nuanced than first impressions suggest We got the CPI number that we expected: a drop in headline inflation and a tolerable core reading on the month. The thing is, we're still looking at headline inflation running at 3.7% and core inflation running at 2.9%. As stand-alone numbers, these are not good. [article, macro/rates]",
       "story_ids": []
+    },
+    {
+      "id": "fx-daily-little-reprieve-from-the-mighty-dollar",
+      "date": "2026-12-11",
+      "title": "FX Daily: Little reprieve from the mighty dollar",
+      "url": "https://think.ing.com/articles/fx-daily-little-reprieve-from-the-mighty-dollar/",
+      "summary": "[auto] Mechanical summary (not analysed): USD: Dollar is overbought, but avoid picking a top The dollar continues to enjoy broad support as investors digest Wednesday's very hawkish message from the Federal Reserve. Chair Kevin Warsh has made it clear that getting inflation lower is the Fed's number one priority and that the 'strong and durable' US economy can handle further tightening. [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "the-commodities-feed-supply-outlook-weighs-on-oi",
+      "date": "2026-12-11",
+      "title": "The Commodities Feed: Supply outlook weighs on oil prices",
+      "url": "https://think.ing.com/articles/the-commodities-feed-supply-outlook-weighs-on-oil-prices/",
+      "summary": "[auto] Mechanical summary (not analysed): US natural gas prices continued to rise, reaching their highest level since late January amid colder weather forecasts and strong LNG export demand. Oil prices, however, came under pressure as concerns over abundant supply and competitive Middle Eastern pricing outweighed geopolitical tensions [article, macro]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2382,6 +2398,10 @@
     {
       "date": "2026-12-10",
       "text": "Auto-ingest (GitHub Actions): 6 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Auto-ingest (GitHub Actions): 2 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
 }
