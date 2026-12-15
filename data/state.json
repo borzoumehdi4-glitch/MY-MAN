@@ -1245,6 +1245,22 @@
       "url": "https://think.ing.com/articles/the-commodities-feed-supply-outlook-weighs-on-oil-prices/",
       "summary": "[auto] Mechanical summary (not analysed): US natural gas prices continued to rise, reaching their highest level since late January amid colder weather forecasts and strong LNG export demand. Oil prices, however, came under pressure as concerns over abundant supply and competitive Middle Eastern pricing outweighed geopolitical tensions [article, macro]",
       "story_ids": []
+    },
+    {
+      "id": "frances-2027-budget-looks-set-to-pass-but-offers",
+      "date": "2026-12-14",
+      "title": "France’s 2027 budget looks set to pass, but offers no fiscal turnaround",
+      "url": "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/",
+      "summary": "[auto] Mechanical summary (not analysed): EUROPE: France is finally close to adopting its 2027 budget, avoiding another year of emergency budget legislation. However, the compromise comes at a cost, with higher taxes and considerable uncertainty over planned spending cuts. Meeting the 5% deficit target will remain a challenge [article, macro]",
+      "story_ids": []
+    },
+    {
+      "id": "fx-daily-activity-currencies-remain-vulnerable",
+      "date": "2026-12-14",
+      "title": "FX Daily: Activity currencies remain vulnerable",
+      "url": "https://think.ing.com/articles/fx-daily-activity-currencies-remain-vulnerable/",
+      "summary": "[auto] Mechanical summary (not analysed): USD: Yield curve continues to flatten Very hawkish communication from the Federal Reserve last week has seen the US two-to-ten-year yield curve continue to flatten. It is now at its flattest levels since late 2024 and is a sign that the Fed has its foot firmly on the monetary brakes. [article, fx]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2401,6 +2417,10 @@
     },
     {
       "date": "2026-12-11",
+      "text": "Auto-ingest (GitHub Actions): 2 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-14",
       "text": "Auto-ingest (GitHub Actions): 2 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
