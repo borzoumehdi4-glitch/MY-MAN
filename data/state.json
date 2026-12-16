@@ -1261,6 +1261,46 @@
       "url": "https://think.ing.com/articles/fx-daily-activity-currencies-remain-vulnerable/",
       "summary": "[auto] Mechanical summary (not analysed): USD: Yield curve continues to flatten Very hawkish communication from the Federal Reserve last week has seen the US two-to-ten-year yield curve continue to flatten. It is now at its flattest levels since late 2024 and is a sign that the Fed has its foot firmly on the monetary brakes. [article, fx]",
       "story_ids": []
+    },
+    {
+      "id": "december-ecb-cheat-sheet-fx-concerns-re-enter-th",
+      "date": "2026-12-15",
+      "title": "December ECB cheat sheet: FX concerns (re-)enter the room",
+      "url": "https://think.ing.com/articles/december-ecb-cheat-sheet-fx-concerns-re-enter-the-room/",
+      "summary": "[auto] Mechanical summary (not analysed): We look at four scenarios for the December ECB meeting [article, fx/macro/rates]",
+      "story_ids": []
+    },
+    {
+      "id": "fx-daily-relentless-dollar-strength",
+      "date": "2026-12-15",
+      "title": "FX Daily: Relentless dollar strength",
+      "url": "https://think.ing.com/articles/fx-daily-relentless-dollar-strength/",
+      "summary": "[auto] Mechanical summary (not analysed): The dollar had another strong session to start the week, with activity currencies hit by a flattening yield curve and shaky risk sentiment [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "riksbank-can-still-look-through-inflation-unders",
+      "date": "2026-12-15",
+      "title": "Riksbank can still look through inflation undershoots",
+      "url": "https://think.ing.com/articles/riksbank-can-still-look-through-inflation-undershoots/",
+      "summary": "[auto] Mechanical summary (not analysed): Inflation prints have been dovish The Riksbank is highly likely to keep rates at 2.00% on 16 December. There was little urgency for back-to-back hikes after November’s meeting, and inflation has continued to undershoot both the Riksbank’s projections and consensus. [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "weve-updated-our-fx-forecasts",
+      "date": "2026-12-15",
+      "title": "We’ve updated our FX forecasts",
+      "url": "https://think.ing.com/articles/weve-updated-our-fx-forecasts/",
+      "summary": "[auto] Mechanical summary (not analysed): The dollar has rallied far more aggressively than we'd expected [article, fx]",
+      "story_ids": []
+    },
+    {
+      "id": "eurozone-industrial-production-up-in-october-but",
+      "date": "2026-12-15",
+      "title": "Eurozone industrial production up in October, but is it sustainable?",
+      "url": "https://think.ing.com/snaps/eurozone-industrial-production-up-in-october-but-is-it-sustainable/",
+      "summary": "[auto] Mechanical summary (not analysed): The 0.2% monthly increase in production is positive, but large country divergence and continued challenges like elevated energy costs put downward pressure on any emerging momentum [article, macro]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2422,6 +2462,10 @@
     {
       "date": "2026-12-14",
       "text": "Auto-ingest (GitHub Actions): 2 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Auto-ingest (GitHub Actions): 5 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
 }
