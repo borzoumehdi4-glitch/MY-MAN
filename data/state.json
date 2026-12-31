@@ -1365,6 +1365,14 @@
       "url": "https://think.ing.com/articles/fx-daily-hawkish-boj-hike-gives-yen-a-chance/",
       "summary": "[auto] Mechanical summary (not analysed): This will be the last FX Daily of 2026. We wish all our dear readers a very Merry Christmas and a Happy and Peaceful New Year. We will resume publication on Monday, 4th January. USD: Import prices remind us why a strong dollar is favoured After a relentless bull run since September, the dollar is finally taking a breather. [article, fx]",
       "story_ids": []
+    },
+    {
+      "id": "us-copper-tariffs-deepen-global-supply-divide",
+      "date": "2026-12-31",
+      "title": "US copper tariffs deepen global supply divide",
+      "url": "https://think.ing.com/articles/us-copper-tariffs-deepen-global-supply-divide/",
+      "summary": "[auto] Mechanical summary (not analysed): Copper surges as US confirms tariffs Copper prices surged after the Trump administration announced a 15% tariff on imports of refined copper and copper alloys from 1 January 2027, rising to 30% a year later. LME copper jumped as much as 9% following the announcement, with COMEX futures posting even stronger gains. [article, commodities]",
+      "story_ids": []
     }
   ],
   "stories": [
@@ -2534,6 +2542,10 @@
     {
       "date": "2026-12-18",
       "text": "Auto-ingest (GitHub Actions): 8 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Auto-ingest (GitHub Actions): 1 paper(s) added with mechanical summaries labelled [auto]; probabilities unchanged, analysis pending."
     }
   ]
 }
